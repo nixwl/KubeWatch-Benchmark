@@ -1,4 +1,4 @@
-﻿# Time-Series Anomaly Detection Benchmark
+# Time-Series Anomaly Detection Benchmark
 
 This publish branch is a reduced benchmark package for kube-watch-v2 experiments.
 
@@ -42,6 +42,4 @@ pip install -r requirements.txt
 bash Code/scripts/run_ocsvm_kube_watch_v2.sh
 ```
 
-The default config runs OCSVM on `Datasets/kube-watch-v2/node_30d` and writes logs/metrics directly under repository-root `result/`.
 
-No `.env`, wandb sweep configs, or private sweep parameters are included in this branch.
