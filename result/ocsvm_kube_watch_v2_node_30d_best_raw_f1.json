@@ -1,0 +1,29 @@
+﻿{
+  "updated_at": "2026-05-12 18:21:04",
+  "algorithm": "ocsvm",
+  "dataset": "kube_watch_v2/node_30d",
+  "selection_metric": "raw_f1",
+  "config": {
+    "window_size": 100,
+    "step": 1,
+    "batch_size": 128,
+    "anomaly_ratio": 1.5,
+    "point_adjust": true,
+    "ocsvm_kernel": "rbf",
+    "ocsvm_nu": 0.05,
+    "ocsvm_gamma": "scale",
+    "ocsvm_window_size": 1,
+    "ocsvm_normalize": true,
+    "ocsvm_max_train_samples": 10000
+  },
+  "metrics": {
+    "raw_accuracy": 0.8872485851438218,
+    "raw_precision": 0.8138915206063477,
+    "raw_recall": 0.3391649805063416,
+    "raw_f1": 0.4788030793883025,
+    "pa_accuracy": 0.9452105893789704,
+    "pa_precision": 0.9026060549719562,
+    "pa_recall": 0.7187484577801905,
+    "pa_f1": 0.8002527576685853
+  }
+}

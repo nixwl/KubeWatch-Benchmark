@@ -1,0 +1,32 @@
+﻿{
+  "algorithm": "ocsvm",
+  "random_state": 42,
+  "dataset": {
+    "name": "node_30d",
+    "data_path": "Datasets/kube-watch-v2",
+    "level": "stack"
+  },
+  "loader": {
+    "window_size": 100,
+    "step": 1,
+    "batch_size": 128,
+    "num_workers": 0,
+    "pin_memory": false
+  },
+  "evaluation": {
+    "anomaly_ratio": 1.5,
+    "point_adjust": true
+  },
+  "paths": {
+    "model_save_path": "checkpoints",
+    "result_path": "result"
+  },
+  "model_params": {
+    "kernel": "rbf",
+    "nu": 0.05,
+    "gamma": "scale",
+    "window_size": 1,
+    "normalize": true,
+    "max_train_samples": 10000
+  }
+}
